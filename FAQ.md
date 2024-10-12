@@ -52,3 +52,5 @@ ofd 格式规范协议详见： https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hc
 使用了第三方库 jbig2dec 去读取jb2格式图片 参考下面链接安装使用jbig2dec 
 https://github.com/rillian/jbig2dec 
 
+6 mac上字体加载有问题,怎么解决？
+A: 作者没有mac......
